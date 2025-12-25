@@ -1,0 +1,28 @@
+.header{
+    height: 300px;
+    /* background-image: url("download\ \(1\).jpg"); */
+    background-image: url("../download.jpg");
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-size: 200ox;
+}
+h3{
+    font-size: 30px;
+    text-decoration: overline;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.second{
+    display: none;
+    visibility: hidden;
+}
+.blog{
+    margin: 10px;
+    border: 10px solid tomato;
+    box-shadow: 10 px 10 px;
+
+}
+.dolor{
+    border: 2px solid burlywood;
+    height: 60px;
+    display: inline-block;
+}
